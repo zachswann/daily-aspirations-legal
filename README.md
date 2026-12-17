@@ -1,2 +1,5 @@
-# daily-aspirations-legal
-Public privacy policy, terms of service and support pages for Daily Aspirations.
+# Daily Aspirations — legal website
+
+Static public legal and support pages only. The application source is kept in a separate private repository.
+
+Published by Zach Swann, Australia. Contact: dailyaspirations.support@gmail.com.
